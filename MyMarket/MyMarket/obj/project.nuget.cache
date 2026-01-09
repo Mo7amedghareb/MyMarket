@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jMxPM6PPnRM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MG13\\source\\repos\\MyMarket\\MyMarket\\MyMarket.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MG13\\.nuget\\packages\\questpdf\\2025.12.1\\questpdf.2025.12.1.nupkg.sha512",
+    "C:\\Users\\MG13\\.nuget\\packages\\system.data.odbc\\10.0.1\\system.data.odbc.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
